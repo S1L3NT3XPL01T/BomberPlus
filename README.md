@@ -150,7 +150,7 @@ python BomberPlusV2.py
 
 ## 👨‍💻 Developer
 
-- Developer: [*@Amirprx3*](https://t.me/Amirprx3)
+- Developer: [*@S1L3NT3XPL01T*](https://t.me/S1L3NT3XPL01T)
 - Telegram Channel: [*@Hacker_Plus_main*](https://t.me/Hacker_Plus_main)
 
 ---
