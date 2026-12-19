@@ -1027,7 +1027,7 @@ def main_menu():
 {b}║              ⟬ Bomber Plus Tool v2.0 ⟭             ║
 {p}╚════════════════════════════════════════════════════╝
 {y} Info:
-    {g}» Coder: {w}@Amirprx3
+    {g}» Coder: {w}@S1L3NT_3XPL01T
     {g}» Channel: {w}@Hacker_Plus_main
 {y} System:
     {g}» Platform: {w}{System}
